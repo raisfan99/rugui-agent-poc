@@ -31,7 +31,7 @@ def main():
         parser.exit(1, f"Refusing to overwrite existing skill: {destination}\n")
     destination.parent.mkdir(parents=True, exist_ok=True)
     destination.mkdir()
-    for name in ("SKILL.md", "editorial-workflow.md"):
+    for name in ("SKILL.md", "editorial-workflow.md", "brand-profile.md", "video-brief.md", "video-workflow.md", "video-review.md"):
         shutil.copy2(source / name, destination / name)
     print(f"Installed {destination}")
 

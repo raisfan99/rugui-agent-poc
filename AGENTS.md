@@ -1,7 +1,7 @@
 # Repository guidance
 
-This project distributes a portable content-creation skill. The canonical instructions live in `SKILL.md`; supporting editorial guidance lives in `editorial-workflow.md`.
+V1 creates roughly 15-second brand-visual and product zoom-in videos from supplied images. Read `SKILL.md` for creation tasks. The stable skill ID is `rugui-content`.
 
-Keep the core independent of vendor tools, model names, API keys, and absolute filesystem paths. Add optional integrations separately and provide a text-only fallback. Preserve relative links when installing the skill directory. Keep installation paths in `install.py` aligned with the README and distinguish untested integrations from verified ones.
+Keep brand rules separate from per-video briefs. Brand visual direction is still being defined: do not invent a fixed palette, shot formula, channel, or vendor. Keep the core independent of coding agents and production tools; distinguish a production plan from an inspected playable export.
 
-For content creation requests in this repository, read `SKILL.md`. For repository maintenance, edit the canonical source rather than an installed copy.
+When editing the skill, keep relative references and the installer file list complete. Preserve the README's distinction between installation tests and unverified native discovery. Public repository files contain reusable guidance and blank templates; client assets and private briefs require separate explicit authorization before publication.
